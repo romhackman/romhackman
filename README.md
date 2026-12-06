@@ -34,3 +34,8 @@ I also create a dedicated wiki for the STMicroelectronics STiH418 4Kopen, provid
 ![](https://github-readme-stats.shion.dev/api?username=romhackman&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=romhackman&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=romhackman&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact&langs_count=10)
+
+
+## ![](https://api.iconify.design/solar/cake-bold-duotone.svg?height=28&color=%238b5cf6) One Year on GitHub
+
+On December 6, 2026, my GitHub account celebrates its first anniversary! Created on December 6, 2025, at 11:40 AM, this first year has been full of learning, experiments, and projects. A huge thank you to the GitHub community and all open-source contributors for sharing knowledge, creating amazing tools, and making the internet a better place. This is just the beginning! ❤️
