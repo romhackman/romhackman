@@ -39,3 +39,28 @@ I also create a dedicated wiki for the STMicroelectronics STiH418 4Kopen, provid
 ## ![](https://api.iconify.design/solar/cake-bold-duotone.svg?height=28&color=%238b5cf6) One Year on GitHub
 
 On December 6, 2026, my GitHub account celebrates its first anniversary! Created on December 6, 2025, at 11:40 AM, this first year has been full of learning, experiments, and projects. A huge thank you to the GitHub community and all open-source contributors for sharing knowledge, creating amazing tools, and making the internet a better place. This is just the beginning! ❤️
+
+<!-- AUTO-REPOSITORIES-START -->
+
+<details>
+
+<summary>
+<strong>My Public Repositories (10)</strong>
+</summary>
+
+| Repository | Description | Languages |
+|:---|:---|:---|
+| [4Kopen-wiki](https://github.com/romhackman/4Kopen-wiki) | Wiki and technical documentation for the STMicroelectronics 4Kopen (B2264) 4K UHD development board, powered by the STiH418 media processor. Hardware specifications, software resources, setup guides, development notes and community knowledge. | HTML, CSS |
+| [Ecole-Direct-Plus-Customer](https://github.com/romhackman/Ecole-Direct-Plus-Customer) | 🎓 Extension navigateur pour personnaliser localement l&#x27;affichage de votre profil sur École Directe Plus — prénom, nom, classe, établissement et photo, sans modifier vos données officielles. | HTML, JavaScript, CSS |
+| [m3u8-downloader](https://github.com/romhackman/m3u8-downloader) | M3U8 Scanner &amp; Downloader Toolkit is a Python-based toolkit with a Firefox extension designed to detect, extract, cache, and download HLS (.m3u8) streams and MP4 videos from websites. It combines automated web scraping, real-time browser stream detection, and downloading through yt-dlp and FFmpeg. | Python, JavaScript, Shell, CSS, Batchfile, HTML |
+| [Manga](https://github.com/romhackman/Manga) | [FR] Manga Downloader est une application open-source pour gérer et automatiser le téléchargement de mangas depuis des sources en ligne. [EN] Manga Downloader is an open-source application to manage and automate manga downloads from online sources. | Python, Batchfile, VBScript |
+| [Manga_Downloader_installer](https://github.com/romhackman/Manga_Downloader_installer) | 📚 Manga Downloader V5.2 – Open-source Python application to download manga from Anime Sama and MangaDex, manage chapters, create PDFs and organize your manga library. Windows &amp; Linux. | Python |
+| [MangaCV2](https://github.com/romhackman/MangaCV2) | [FR] MangaCV2 est une application open-source pour gérer et automatiser le téléchargement de mangas depuis des sources en ligne. [EN] MangaCV2 is an open-source application to manage and automate manga downloads from online sources. | C++, C, CMake, Makefile |
+| [minimsys](https://github.com/romhackman/minimsys) | minimsys est un outil CLI léger en C++17 pour rechercher, inspecter et télécharger des packages MSYS2 sans avoir besoin de pacman ni d&#x27;un environnement MSYS2 complet. Il gère les dépendances, le cache local, la recherche de packages et l&#x27;historique des téléchargements. | C++, Shell, CMake, Python, Batchfile |
+| [romhackman](https://github.com/romhackman/romhackman) | No description | Python |
+| [scrapedomaine](https://github.com/romhackman/scrapedomaine) | A lightweight Python scraper that automatically retrieves the current Anime-Sama URL, follows redirects, and extracts its domain extension. | Python |
+| [Test_zone_plugins](https://github.com/romhackman/Test_zone_plugins) | 🧩 Outil de création et de gestion de plugins pour Manga Downloader. Génération automatique de projets, gestion des dépendances Python et analyse des imports. Compatible Windows et Linux.  🧩 Plugin creation and management tool for Manga Downloader. Automatically generate plugin projects, manage Python dependencies and analyze imports. win linux | Python, Batchfile, Shell |
+
+</details>
+
+<!-- AUTO-REPOSITORIES-END -->
