@@ -17,6 +17,11 @@ on:
 permissions:
   contents: write
 
+# Prevent simultaneous README updates.
+concurrency:
+  group: readme-indexer
+  cancel-in-progress: false
+
 jobs:
   update-readme:
     runs-on: ubuntu-latest
@@ -24,6 +29,9 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
 
       - name: Setup Python
         uses: actions/setup-python@v7
@@ -52,9 +60,18 @@ jobs:
 
           git add README.md
 
-          if ! git diff --cached --quiet; then
-            git commit -m "Update public repositories index"
-            git push
-          else
+          if git diff --cached --quiet; then
             echo "README already up to date."
+            exit 0
           fi
+
+          git commit -m "Update public repositories index"
+
+          # Retrieve the latest remote changes.
+          git fetch origin main
+
+          # Rebase the generated commit onto the latest main.
+          git rebase origin/main
+
+          # Push the updated branch.
+          git push origin HEAD:main
