@@ -14,7 +14,7 @@ from pathlib import Path
 
 USERNAME = "romhackman"
 
-README = Path(__file__).parent / "README.md"
+README = Path(__file__).parent.parent / "README.md"
 
 API_URL = (
     f"https://api.github.com/users/{USERNAME}/repos"
