@@ -15,7 +15,7 @@ on:
     branches:
       - main
     paths:
-      - "update_readme.py"
+      - ".github/update_readme.py"
       - ".github/workflows/update-readme.yml"
 
 # Autoriser GitHub Actions à modifier le README
