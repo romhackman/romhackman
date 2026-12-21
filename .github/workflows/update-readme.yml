@@ -2,15 +2,11 @@
 name: Automatic README Repository Indexer
 
 on:
-
-  # Exécution automatique chaque jour à 03h00 UTC
   schedule:
     - cron: "0 3 * * *"
 
-  # Exécution manuelle depuis GitHub
   workflow_dispatch:
 
-  # Exécution après modification du script
   push:
     branches:
       - main
@@ -18,52 +14,47 @@ on:
       - ".github/update_readme.py"
       - ".github/workflows/update-readme.yml"
 
-# Autoriser GitHub Actions à modifier le README
 permissions:
   contents: write
 
 jobs:
-
   update-readme:
-
     runs-on: ubuntu-latest
 
     steps:
-
-      # Récupération du repository
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
-      # Installation de Python
       - name: Setup Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
-      # Exécution du programme Python
+      - name: Check Python syntax
+        run: |
+          python --version
+          python -m py_compile .github/update_readme.py
+
+      - name: Verify repository files
+        run: |
+          test -f README.md
+          test -f .github/update_readme.py
+
       - name: Run repository indexer
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python update_readme.py
+        run: python -u .github/update_readme.py
 
-      # Enregistrement automatique sur GitHub
       - name: Commit README changes
         run: |
-
           git config user.name "github-actions[bot]"
-
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           git add README.md
 
           if ! git diff --cached --quiet; then
-
             git commit -m "Update public repositories index"
-
             git push
-
           else
-
             echo "README already up to date."
-
           fi
